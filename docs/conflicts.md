@@ -1,6 +1,6 @@
 # Package Conflict Report
 
-_Generated: 2026-11-23 20:58 UTC_
+_Generated: 2026-11-30 22:08 UTC_
 
 | | Count |
 |---|---:|
@@ -58,12 +58,12 @@ Exist in alpha as a pre-release; absent from testing because no stable version i
 | `ovos-lang-detector-classics-plugin` | 0.0.2a4 | — |
 | `ovos-media-classifier` | 0.2.1a2 | — |
 | `ovos-media-plugin-mplayer` | 0.2.2a1 | — |
-| `ovos-media-plugin-mpv` | 1.0.2a1 | — |
+| `ovos-media-plugin-mpv` | 1.0.3a1 | — |
 | `ovos-media-plugin-qt5` | 0.1.0a2 | — |
 | `ovos-media-plugin-simple` | 0.1.0a1 | — |
-| `ovos-media-plugin-vlc` | 0.2.1a1 | — |
+| `ovos-media-plugin-vlc` | 0.2.2a1 | — |
 | `ovos-option-matcher-fuzzy-plugin` | 0.0.4a1 | 0.0.1 |
-| `ovos-spec-tools` | 1.17.1a2 | — |
+| `ovos-spec-tools` | 1.17.2a1 | — |
 | `ovos-stt-plugin-azure` | 0.0.0a4 | — |
 | `ovos-stt-plugin-rover` | 0.1.0a3 | 0.0.1 |
 | `ovos-transcription-validator-plugin` | 0.1.4a1 | 0.1.0 |
