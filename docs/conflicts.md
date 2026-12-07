@@ -1,6 +1,6 @@
 # Package Conflict Report
 
-_Generated: 2026-11-30 22:08 UTC_
+_Generated: 2026-12-07 22:50 UTC_
 
 | | Count |
 |---|---:|
@@ -57,13 +57,13 @@ Exist in alpha as a pre-release; absent from testing because no stable version i
 | `ovos-google-translate-plugin` | 0.0.4a3 | — |
 | `ovos-lang-detector-classics-plugin` | 0.0.2a4 | — |
 | `ovos-media-classifier` | 0.2.1a2 | — |
-| `ovos-media-plugin-mplayer` | 0.2.2a1 | — |
+| `ovos-media-plugin-mplayer` | 0.2.4a1 | — |
 | `ovos-media-plugin-mpv` | 1.0.3a1 | — |
 | `ovos-media-plugin-qt5` | 0.1.0a2 | — |
 | `ovos-media-plugin-simple` | 0.1.0a1 | — |
 | `ovos-media-plugin-vlc` | 0.2.2a1 | — |
 | `ovos-option-matcher-fuzzy-plugin` | 0.0.4a1 | 0.0.1 |
-| `ovos-spec-tools` | 1.17.2a1 | — |
+| `ovos-spec-tools` | 1.18.2a1 | — |
 | `ovos-stt-plugin-azure` | 0.0.0a4 | — |
 | `ovos-stt-plugin-rover` | 0.1.0a3 | 0.0.1 |
 | `ovos-transcription-validator-plugin` | 0.1.4a1 | 0.1.0 |
@@ -72,7 +72,7 @@ Exist in alpha as a pre-release; absent from testing because no stable version i
 | `ovos-wikipedia-plugin` | 1.1.2a5 | — |
 | `ovos-wolfram-alpha-plugin` | 1.1.5a1 | — |
 | `ovos-wordnet-plugin` | 0.1.7a1 | 0.1.0 |
-| `ovos-yes-no-plugin` | 0.4.1a1 | 0.3.0 |
+| `ovos-yes-no-plugin` | 0.4.5a1 | 0.3.0 |
 
 ---
 
@@ -122,7 +122,7 @@ Exact versions uv would install for each constraints file (Python 3.10, transiti
 | `ovos-mark1-utils` | 0.0.1 |
 | `ovos-media-plugin-chromecast` | 0.1.3 |
 | `ovos-media-plugin-spotify` | 0.2.7 |
-| `ovos-messagebus` | 0.2.1a6 |
+| `ovos-messagebus` | 0.2.7a1 |
 | `ovos-microphone-plugin-alsa` | 0.1.3 |
 | `ovos-microphone-plugin-files` | 0.0.1 |
 | `ovos-microphone-plugin-sounddevice` | 0.0.2 |
