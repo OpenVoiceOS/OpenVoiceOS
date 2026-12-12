@@ -169,6 +169,6 @@ hivemind-http-protocol>=0.0.21a1
 hivemind-json-db-plugin>=0.0.7a2
 hivemind-ovos-agent-plugin>=0.5.5a2
 hivemind-plugin-manager>=0.11.2a1
-hivemind-redis-database>=0.1.1a9
+hivemind-redis-database>=0.1.2a1
 hivemind-sqlite-database>=0.4.3a11
 hivemind-websocket-protocol>=1.0.8a1
