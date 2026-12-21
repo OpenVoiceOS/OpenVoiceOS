@@ -1,6 +1,6 @@
 # Package Conflict Report
 
-_Generated: 2026-12-15 06:18 UTC_
+_Generated: 2026-12-21 18:43 UTC_
 
 | | Count |
 |---|---:|
@@ -53,7 +53,7 @@ Exist in alpha as a pre-release; absent from testing because no stable version i
 | `hivemind-ovos-agent-plugin` | 0.5.5a2 | 0.1.0 |
 | `hivemind-sqlite-database` | 0.4.3a11 | 0.2.1 |
 | `ovos-agentic-loop` | 0.2.5a1 | 0.1.0 |
-| `ovos-ddg-plugin` | 1.1.7a1 | — |
+| `ovos-ddg-plugin` | 1.1.7a2 | — |
 | `ovos-google-translate-plugin` | 0.0.4a3 | — |
 | `ovos-lang-detector-classics-plugin` | 0.0.2a4 | — |
 | `ovos-media-classifier` | 0.2.5a1 | — |
