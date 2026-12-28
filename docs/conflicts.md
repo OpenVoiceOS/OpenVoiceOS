@@ -1,6 +1,6 @@
 # Package Conflict Report
 
-_Generated: 2026-12-21 18:43 UTC_
+_Generated: 2026-12-28 19:52 UTC_
 
 | | Count |
 |---|---:|
@@ -38,7 +38,7 @@ Present in testing but excluded on newer Python via `; python_version < "X.Y"` m
 | Package | Alpha version | Supported | Excluded |
 |---------|:-------------:|-----------|----------|
 | `ovos-tts-plugin-nos` |  | 3.10, 3.11, 3.12, 3.13 | 3.14, 3.15 |
-| `ovos-ww-plugin-openwakeword` | 0.4.9a1 | 3.10, 3.11 | 3.12, 3.13, 3.14, 3.15 |
+| `ovos-ww-plugin-openwakeword` | 0.4.9a2 | 3.10, 3.11 | 3.12, 3.13, 3.14, 3.15 |
 
 ---
 
@@ -49,30 +49,30 @@ Exist in alpha as a pre-release; absent from testing because no stable version i
 
 | Package | Alpha version | Latest stable |
 |---------|:-------------:|:-------------:|
-| `hivemind-json-db-plugin` | 0.0.7a2 | 0.0.2 |
-| `hivemind-ovos-agent-plugin` | 0.5.5a2 | 0.1.0 |
-| `hivemind-sqlite-database` | 0.4.3a11 | 0.2.1 |
-| `ovos-agentic-loop` | 0.2.5a1 | 0.1.0 |
-| `ovos-ddg-plugin` | 1.1.7a2 | — |
-| `ovos-google-translate-plugin` | 0.0.4a3 | — |
-| `ovos-lang-detector-classics-plugin` | 0.0.2a4 | — |
-| `ovos-media-classifier` | 0.2.5a1 | — |
+| `hivemind-json-db-plugin` | 0.1.0a1 | 0.0.2 |
+| `hivemind-ovos-agent-plugin` | 0.5.5a3 | 0.1.0 |
+| `hivemind-sqlite-database` | 0.5.0a1 | 0.2.1 |
+| `ovos-agentic-loop` | 0.2.5a2 | 0.1.0 |
+| `ovos-ddg-plugin` | 1.1.8a3 | — |
+| `ovos-google-translate-plugin` | 0.0.5a2 | — |
+| `ovos-lang-detector-classics-plugin` | 0.0.4a2 | — |
+| `ovos-media-classifier` | 0.2.13a2 | — |
 | `ovos-media-plugin-mplayer` | 0.2.5a1 | — |
 | `ovos-media-plugin-mpv` | 1.0.3a1 | — |
 | `ovos-media-plugin-qt5` | 0.1.0a2 | — |
 | `ovos-media-plugin-simple` | 0.1.0a1 | — |
 | `ovos-media-plugin-vlc` | 0.2.2a1 | — |
-| `ovos-option-matcher-fuzzy-plugin` | 0.0.4a1 | 0.0.1 |
-| `ovos-spec-tools` | 1.20.0a1 | — |
-| `ovos-stt-plugin-azure` | 0.0.0a4 | — |
-| `ovos-stt-plugin-rover` | 0.1.0a3 | 0.0.1 |
-| `ovos-transcription-validator-plugin` | 0.1.4a1 | 0.1.0 |
-| `ovos-tts-plugin-beepspeak` | 0.1.1a1 | — |
+| `ovos-option-matcher-fuzzy-plugin` | 0.0.5a2 | 0.0.1 |
+| `ovos-spec-tools` | 1.20.1a2 | — |
+| `ovos-stt-plugin-azure` | 0.0.1a2 | — |
+| `ovos-stt-plugin-rover` | 0.1.1a2 | 0.0.1 |
+| `ovos-transcription-validator-plugin` | 0.1.6a3 | 0.1.0 |
+| `ovos-tts-plugin-beepspeak` | 0.1.1a3 | — |
 | `ovos-tts-plugin-matxa-multispeaker-cat` | 0.0.1a5 | — |
-| `ovos-wikipedia-plugin` | 1.1.2a5 | — |
-| `ovos-wolfram-alpha-plugin` | 1.1.5a1 | — |
-| `ovos-wordnet-plugin` | 0.1.7a1 | 0.1.0 |
-| `ovos-yes-no-plugin` | 0.4.5a1 | 0.3.0 |
+| `ovos-wikipedia-plugin` | 1.1.2a6 | — |
+| `ovos-wolfram-alpha-plugin` | 1.1.7a2 | — |
+| `ovos-wordnet-plugin` | 0.1.7a2 | 0.1.0 |
+| `ovos-yes-no-plugin` | 0.4.6a2 | 0.3.0 |
 
 ---
 
@@ -122,7 +122,7 @@ Exact versions uv would install for each constraints file (Python 3.10, transiti
 | `ovos-mark1-utils` | 0.0.1 |
 | `ovos-media-plugin-chromecast` | 0.1.3 |
 | `ovos-media-plugin-spotify` | 0.2.7 |
-| `ovos-messagebus` | 0.2.7a1 |
+| `ovos-messagebus` | 0.2.7a2 |
 | `ovos-microphone-plugin-alsa` | 0.1.3 |
 | `ovos-microphone-plugin-files` | 0.0.1 |
 | `ovos-microphone-plugin-sounddevice` | 0.0.2 |
