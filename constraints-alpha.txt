@@ -1,4 +1,4 @@
-ovos-adapt-parser>=1.6.11a2
+ovos-adapt-parser>=1.6.12a1
 ovos-agentic-loop>=0.2.5a2
 ovos-audio>=2.3.6a2
 ovos-audio-plugin-simple>=0.1.4a3
